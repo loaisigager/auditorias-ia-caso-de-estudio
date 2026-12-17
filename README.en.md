@@ -8,9 +8,11 @@ A Python system (≈6,400 lines) that prepares point-of-sale audits from each st
 
 ![The script filling in the survey and stopping at a new question](media/llenado_celular.gif)
 
-| Video (44 s) | English | Español |
-|---|---|---|
-| How it works, from the photos to the filled-in survey | [watch](media/videos/automatizacion_en.mp4) | [ver](media/videos/automatizacion_es.mp4) |
+## Video: how it works, from the photos to the filled-in survey · 44 s
+
+https://github.com/user-attachments/assets/98e0814c-acfd-4e84-a802-ab58803224c5
+
+[Video file](media/videos/automatizacion_en.mp4) · [Versión en español](media/videos/automatizacion_es.mp4)
 
 ## The problem
 

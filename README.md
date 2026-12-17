@@ -8,9 +8,11 @@ Un sistema en Python (≈6.400 líneas) que prepara auditorías de puntos de ven
 
 ![El script llenando la encuesta y deteniéndose ante una pregunta nueva](media/llenado_celular.gif)
 
-| Video (44 s) | Español | English |
-|---|---|---|
-| Cómo funciona, de las fotos a la encuesta llena | [ver](media/videos/automatizacion_es.mp4) | [watch](media/videos/automatizacion_en.mp4) |
+## Video: cómo funciona, de las fotos a la encuesta llena · 44 s
+
+https://github.com/user-attachments/assets/7aad08b1-82e4-4d3e-aa58-c286aa578064
+
+[Archivo del video](media/videos/automatizacion_es.mp4) · [English version](media/videos/automatizacion_en.mp4)
 
 ## El problema
 
