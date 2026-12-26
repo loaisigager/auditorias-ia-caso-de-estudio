@@ -12,7 +12,7 @@ A Python system (≈6,400 lines) that prepares point-of-sale audits from each st
 
 https://github.com/user-attachments/assets/98e0814c-acfd-4e84-a802-ab58803224c5
 
-[Video file](media/videos/automatizacion_en.mp4) · [Versión en español](media/videos/automatizacion_es.mp4)
+[Video file](https://loaisigager.github.io/auditorias-ia-caso-de-estudio/media/videos/automatizacion_en.mp4) · [Versión en español](https://loaisigager.github.io/auditorias-ia-caso-de-estudio/media/videos/automatizacion_es.mp4)
 
 ## The problem
 

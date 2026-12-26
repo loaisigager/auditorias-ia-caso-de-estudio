@@ -12,7 +12,7 @@ Un sistema en Python (≈6.400 líneas) que prepara auditorías de puntos de ven
 
 https://github.com/user-attachments/assets/7aad08b1-82e4-4d3e-aa58-c286aa578064
 
-[Archivo del video](media/videos/automatizacion_es.mp4) · [English version](media/videos/automatizacion_en.mp4)
+[Archivo del video](https://loaisigager.github.io/auditorias-ia-caso-de-estudio/media/videos/automatizacion_es.mp4) · [English version](https://loaisigager.github.io/auditorias-ia-caso-de-estudio/media/videos/automatizacion_en.mp4)
 
 ## El problema
 
